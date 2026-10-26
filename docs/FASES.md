@@ -5,14 +5,14 @@ Este documento organiza a construção do Versiona PHP em etapas incrementais. O
 ## Fase 1: estrutura inicial do projeto PHP CLI
 
 - [ ] Definir a versão mínima do PHP.
-- [ ] Criar o `composer.json`.
-- [ ] Configurar autoload PSR-4.
-- [ ] Criar o executável `bin/versiona`.
+- [x] Criar o `composer.json`.
+- [x] Configurar autoload PSR-4.
+- [x] Criar o executável `bin/versiona`.
 - [ ] Criar as pastas iniciais de código e testes.
-- [ ] Implementar o ponto de entrada da aplicação CLI.
-- [ ] Definir a interface comum dos comandos.
-- [ ] Implementar o roteamento de argumentos para comandos.
-- [ ] Padronizar mensagens de erro e códigos de saída.
+- [x] Implementar o ponto de entrada da aplicação CLI.
+- [x] Definir a interface comum dos comandos.
+- [x] Implementar o roteamento de argumentos para comandos.
+- [x] Padronizar mensagens de erro e códigos de saída.
 - [ ] Configurar PHPUnit.
 - [ ] Criar testes básicos do ponto de entrada.
 
@@ -26,15 +26,15 @@ A aplicação deve iniciar, reconhecer comandos e informar quando um comando for
 
 ## Fase 2: comando `init`
 
-- [ ] Localizar e validar o diretório de trabalho.
-- [ ] Impedir inicialização duplicada acidental.
-- [ ] Criar a pasta `.versiona`.
-- [ ] Criar as pastas de objetos e referências.
-- [ ] Criar o arquivo `HEAD`.
-- [ ] Criar o arquivo de stage `index`.
-- [ ] Criar a configuração local inicial.
-- [ ] Definir a branch inicial como `main`.
-- [ ] Garantir que uma falha não deixe uma estrutura parcial inválida.
+- [x] Localizar e validar o diretório de trabalho.
+- [x] Impedir inicialização duplicada acidental.
+- [x] Criar a pasta `.versiona`.
+- [x] Criar as pastas de objetos e referências.
+- [x] Criar o arquivo `HEAD`.
+- [x] Criar o arquivo de stage `index`.
+- [x] Criar a configuração local inicial.
+- [x] Definir a branch inicial como `main`.
+- [x] Garantir que uma falha não deixe uma estrutura parcial inválida.
 - [ ] Cobrir o comando com testes.
 
 Resultado esperado:

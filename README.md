@@ -163,4 +163,4 @@ A versão em Go permitirá comparar decisões de arquitetura, tipagem, distribui
 
 ## Estado do projeto
 
-O projeto está em fase inicial de documentação e planejamento. Ainda não existe implementação funcional.
+O comando `init` já está disponível para criar a estrutura inicial de um repositório local. Os demais comandos ainda estão em desenvolvimento.
